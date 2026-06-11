@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>NotificationSettings</key>
+			<array>
+				<dict>
+					<key>BundleIdentifier</key>
+					<string>com.apple.BTMNotificationAgent</string>
+					<key>NotificationsEnabled</key>
+					<false/>
+					<key>ShowInNotificationCenter</key>
+					<false/>
+					<key>ShowInLockScreen</key>
+					<false/>
+					<key>SoundsEnabled</key>
+					<false/>
+					<key>BadgesEnabled</key>
+					<false/>
+					<key>CriticalAlertEnabled</key>
+					<false/>
+					<key>AlertType</key>
+					<integer>0</integer>
+				</dict>
+				<dict>
+					<key>BundleIdentifier</key>
+					<string>com.apple.btmnotificationagent</string>
+					<key>NotificationsEnabled</key>
+					<false/>
+					<key>ShowInNotificationCenter</key>
+					<false/>
+					<key>ShowInLockScreen</key>
+					<false/>
+					<key>SoundsEnabled</key>
+					<false/>
+					<key>BadgesEnabled</key>
+					<false/>
+					<key>CriticalAlertEnabled</key>
+					<false/>
+					<key>AlertType</key>
+					<integer>0</integer>
+				</dict>
+			</array>
+			<key>PayloadDisplayName</key>
+			<string>Disable Background Task Management Notifications</string>
+			<key>PayloadIdentifier</key>
+			<string>com.tarioyou.notificationsettings.btm.1CEA1FB0-C107-4190-A04D-5287701319C2</string>
+			<key>PayloadType</key>
+			<string>com.apple.notificationsettings</string>
+			<key>PayloadUUID</key>
+			<string>1CEA1FB0-C107-4190-A04D-5287701319C2</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Disables macOS Login Items / Background Items Added notifications without disabling the background items themselves.</string>
+	<key>PayloadDisplayName</key>
+	<string>Disable Background Items Added Notifications</string>
+	<key>PayloadIdentifier</key>
+	<string>com.tarioyou.disable-btm-notifications.8F6B19C0-E341-4C79-9FA2-C9974B7FDE58</string>
+	<key>PayloadOrganization</key>
+	<string>Tario</string>
+	<key>PayloadRemovalDisallowed</key>
+	<false/>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>8F6B19C0-E341-4C79-9FA2-C9974B7FDE58</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+</dict>
+</plist>
