@@ -1,13 +1,20 @@
-# Disable Background Items Added Notifications
+# Disable macOS System Nuisance Notifications
 
-Small macOS configuration profile that suppresses the system "Background Items Added" / "Login Items" notification family.
+Small macOS configuration profile that suppresses a few noisy system notification families:
 
-The profile targets the macOS Background Task Management notification agent:
+- "Background Items Added" / "Login Items"
+- Time Machine "No Backups" reminders
+
+The profile targets these notification identifiers:
 
 - `com.apple.BTMNotificationAgent`
 - `com.apple.btmnotificationagent`
+- `_system_center_:com.apple.tmhelperagent`
+- `com.apple.timemachine.HelperAgent`
+- `com.apple.TMHelperAgent`
+- `com.apple.backup.launcher`
 
-It does not disable, unload, or remove any background items. It only disables the notification surface that announces newly registered login/background items.
+It does not disable, unload, or remove any background items or Time Machine services. It only disables the notification surfaces.
 
 ## Install
 
@@ -25,7 +32,7 @@ Open:
 System Settings > General > Device Management
 ```
 
-Select `Disable Background Items Added Notifications`, then remove the profile.
+Select `Disable macOS System Nuisance Notifications`, then remove the profile.
 
 ## Audit Background Items
 
